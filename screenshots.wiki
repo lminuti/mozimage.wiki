@@ -1,0 +1,33 @@
+[https://mozimage.googlecode.com/hg/docs/shot01.png]
+
+mozImage under mozilla firefox menu
+
+----
+
+[https://mozimage.googlecode.com/hg/docs/shot02.png]
+
+mozImage showing a photo
+
+----
+
+[https://mozimage.googlecode.com/hg/docs/shot03.png]
+
+Options dialog box
+
+----
+
+[https://mozimage.googlecode.com/hg/docs/shot04.png]
+
+Macro configuration panel
+
+----
+
+[https://mozimage.googlecode.com/hg/docs/shot05.png]
+
+mozImage showing the images of [http://www.mondogufo.it/]
+
+----
+
+[https://mozimage.googlecode.com/hg/docs/shot07.png]
+
+mozImage on windows 7
