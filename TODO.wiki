@@ -1,0 +1,12 @@
+= Introduction =
+
+The main topic of the next release is the compliance of the Firefox extensions standards to be able to deploy to mozilla.org.
+
+
+= Details =
+
+  * Put every function, object and variable inside a namespace
+  * Remove any hidden file or folder from the xpi
+  * Remove any _iframe_ o _browser_ without the _type_ attrubute
+  * Remove 'string' inside _settimeout_
+  * All code must work with the latest version of firefox
