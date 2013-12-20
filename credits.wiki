@@ -1,0 +1,32 @@
+= Developers =
+
+ *  Luca "Lithian" Minuti
+    Main developer
+ *  Michiel Nauta
+    Sorting procedure
+ *  Galileo Vidoni
+    New icons
+    Spanish translation
+ *  Andrew Westrate
+    Full screen
+    More on sorting procedure
+ *  Zachary Hopkins
+    mozImage Logo
+ *  My Hoang
+    French translation
+    Options dialog
+    MozImage_Edit module
+ *  Tomas Brabenec
+    Czech translation
+ *  Norah Marinkovic
+    Japanese translation
+ *  Leif Sandvik
+    Swedish translation
+ *  Gerard Mestre
+    Catalan translation
+ *  Fan Ho Yin
+    Chinese translation
+ *  Oliver Roth
+    German translation
+ *  Peter (SlovakSoft)
+    Slovak translation
